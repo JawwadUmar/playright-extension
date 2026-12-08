@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f2ed">
+  <meta name="description" content="Hover over an element. Get a verified Playwright locator. Locator Lens is a free, open-source Chrome and Edge extension for Python and JavaScript.">
+  <meta name="author" content="Jawwad Umar">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Locator Lens — Less hunting. More building.">
+  <meta property="og:description" content="Your next Playwright locator is a hover away. A free, local-first browser extension by Jawwad Umar.">
+  <meta property="og:url" content="https://jawwadumar.github.io/playright-extension/">
+  <meta property="og:image" content="https://jawwadumar.github.io/playright-extension/assets/social-preview.png">
+  <meta property="og:image:alt" content="Locator Lens. Less hunting. More building. Verified Playwright locators, a hover away.">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Locator Lens — Less hunting. More building.</title>
+  <link rel="canonical" href="https://jawwadumar.github.io/playright-extension/">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/instrument-serif-regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./theme.js"></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-lens" viewBox="0 0 32 32"><path d="M10 4H4v6m18-6h6v6M4 22v6h6m18-6v6h-6"/><circle cx="15" cy="15" r="6"/><path d="m19.5 19.5 4 4"/></symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.7M15 22v-3.9c0-1.1.1-1.5-.5-2.1 3.1-.3 6.3-1.5 6.3-6.8A5.3 5.3 0 0 0 19.3 5c.2-1 .1-2.1-.4-3 0 0-1.2-.4-4 1.5a13.8 13.8 0 0 0-7.3 0C4.8 1.6 3.6 2 3.6 2c-.5.9-.6 2-.4 3a5.3 5.3 0 0 0-1.5 4.2c0 5.3 3.2 6.5 6.3 6.8-.5.5-.6 1.1-.5 2.1V22" transform="translate(1 0) scale(.95)"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 8V3H3v12h5"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M20.8 13.3A9 9 0 0 1 10.7 3.2a9 9 0 1 0 10.1 10.1Z"/></symbol>
+    <symbol id="icon-cursor" viewBox="0 0 24 24"><path d="m5 3 14 10-7 1-3 6Z"/></symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6Z"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-15-2 18"/></symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/></symbol>
+  </svg>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="Locator Lens home"><svg class="brand-mark"><use href="#icon-lens"/></svg><span>Locator Lens<span class="brand-period">.</span></span></a>
+      <nav class="desktop-nav" aria-label="Main navigation"><a href="#idea">The idea</a><a href="#playground">Playground</a><a href="#get-started">Get started</a></nav>
+      <div class="header-actions"><a class="github-link" data-repository href="https://github.com/JawwadUmar/playright-extension"><svg class="icon"><use href="#icon-github"/></svg><span>GitHub</span></a><span class="header-divider"></span><button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><svg class="icon theme-moon"><use href="#icon-moon"/></svg><svg class="icon theme-sun"><use href="#icon-sun"/></svg></button></div>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="eyebrow"><span class="tiny-cross" aria-hidden="true">✳</span> A SMALL TOOL FOR BETTER PLAYWRIGHT TESTS</div>
+      <div class="hero-grid">
+        <h1 id="hero-title">Less hunting.<br>More <em>building.</em></h1>
+        <div class="hero-aside"><p>The right element.<br>The right locator.<br>Right where you hover.</p><span class="aside-note">For the details that slow you down.</span></div>
+      </div>
+      <div class="hero-bottom">
+        <div><p class="hero-description">Meet Locator Lens. Hover over any element, get a verified Playwright locator, and get back to what you’re building.</p><div class="hero-ctas"><a class="button button-primary" href="#get-started"><svg class="icon"><use href="#icon-download"/></svg>Get the extension</a><a class="underlined-link" href="#playground">Give it a try below</a></div></div>
+        <dl class="project-notes"><div><dt>Made for</dt><dd>Chrome &amp; Edge</dd></div><div><dt>Speaks</dt><dd>Python &amp; JavaScript</dd></div><div><dt>Yours to use</dt><dd>Free &amp; open source</dd></div></dl>
+      </div>
+    </section>
+
+    <section class="playground-section" id="playground" aria-labelledby="playground-title">
+      <div class="section-kicker"><h2 id="playground-title">A little less abstract. A little more hands-on.</h2><span class="preview-label">INTERACTIVE PREVIEW</span></div>
+      <div class="playground">
+        <div class="sample-browser">
+          <div class="browser-chrome"><div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div><span class="address"><svg class="icon"><use href="#icon-shield"/></svg>your-next-project.local</span><svg class="icon browser-lens"><use href="#icon-lens"/></svg></div>
+          <div class="sample-app">
+            <div class="sample-nav"><span class="sample-brand"><span aria-hidden="true">◈</span> studio</span><span class="sample-avatar" aria-hidden="true">S</span></div>
+            <div class="sample-content"><div class="sample-breadcrumb">Workspace <span>/</span> Overview</div><div class="sample-heading"><h3>Your next big thing.</h3><span class="sample-plan">Personal workspace</span></div><p class="sample-intro">A clean slate for something good.</p>
+              <div class="sample-form"><label for="project-name">Project name</label><input id="project-name" type="text" value="Something worth building" data-demo-target="name" autocomplete="off" spellcheck="false"><div class="sample-form-bottom"><span>Great ideas start small.</span><button type="button" class="sample-create is-inspected" data-demo-target="create">Create project</button></div></div>
+              <div class="sample-footer"><span><svg class="icon"><use href="#icon-cursor"/></svg>Hover, focus, or tap to inspect</span><button type="button" class="sample-settings" data-demo-target="settings">Workspace settings</button></div>
+            </div>
+          </div>
+        </div>
+        <div class="locator-panel">
+          <div class="panel-heading"><span><svg class="icon"><use href="#icon-lens"/></svg>LOCATOR LENS</span><span class="inspection-indicator">Inspecting</span></div>
+          <div class="target-description"><span class="target-tag" id="target-tag">BUTTON</span><span id="target-name">Create project</span></div>
+          <div class="language-switch" role="group" aria-label="Locator language"><button type="button" data-language="python" aria-pressed="true">Python</button><button type="button" data-language="javascript" aria-pressed="false">JavaScript</button></div>
+          <div class="code-output"><pre><code id="locator-code">page.<span class="syntax-method">get_by_role</span>(<span class="syntax-string">"button"</span>,
+    name=<span class="syntax-string">"Create project"</span>,
+    exact=<span class="syntax-value">True</span>)</code></pre></div>
+          <div class="validation"><span class="verified"><svg class="icon"><use href="#icon-check"/></svg>Unique match</span><span>1 element · exact target</span></div>
+          <button class="copy-button" id="copy-locator" type="button"><svg class="icon"><use href="#icon-copy"/></svg><span>Copy locator</span></button>
+          <p class="panel-footnote">A locator you can put straight to work.</p>
+        </div>
+      </div>
+      <div class="playground-caption"><span><span class="caption-mark" aria-hidden="true">↳</span> A guided demo. The extension works on the pages you already use.</span><span>Hover. Verify. Copy.</span></div>
+    </section>
+
+    <section class="idea-section section-space" id="idea" aria-labelledby="idea-title">
+      <div class="section-label">THE IDEA</div>
+      <div class="idea-content"><h2 class="display-title" id="idea-title">Your browser knows the element.<br><em>Now your test can, too.</em></h2><div class="idea-copy"><p>Finding a selector shouldn’t mean digging through the DOM, guessing at generated classes, or copying a path that breaks tomorrow.</p><p>Locator Lens finds the element you mean, checks that the locator matches it uniquely, and gives you clean Playwright code. One less thing between you and a working test.</p></div></div>
+    </section>
+
+    <section class="features-section" aria-label="What makes Locator Lens useful">
+      <article class="feature"><svg class="feature-icon"><use href="#icon-cursor"/></svg><h3>Point. Don’t dig.</h3><p>Hover over a button, field, or link. The element is highlighted and its locator appears right beside it.</p><span class="feature-detail">Your workflow, uninterrupted.</span></article>
+      <article class="feature"><svg class="feature-icon"><use href="#icon-check"/></svg><h3>Verified before you copy.</h3><p>Every recommendation must match exactly one element and resolve to the intended target. Fragile fallbacks are clearly marked.</p><span class="feature-detail">Checked against Playwright’s evaluator.</span></article>
+      <article class="feature"><svg class="feature-icon"><use href="#icon-code"/></svg><h3>Two languages. Same intent.</h3><p>Switch between Python and JavaScript. Prefer roles, accessible names, and labels over brittle CSS paths.</p><span class="feature-detail">Ready for your next test.</span></article>
+    </section>
+
+    <aside class="privacy-note"><svg class="privacy-icon"><use href="#icon-shield"/></svg><div><h3>What happens in your browser, stays in your browser.</h3><p>No accounts. No API keys. No selector data sent to a server. Just a tool doing its job, locally.</p></div><span class="local-label">LOCAL BY DESIGN</span></aside>
+
+    <section class="install-section section-space" id="get-started" aria-labelledby="install-title">
+      <div class="install-intro"><div class="section-label">GET STARTED</div><h2 class="display-title" id="install-title">A few clicks.<br><em>Then you’re in.</em></h2><p>No build step needed. Download the ready-to-load extension and make yourself at home.</p><a class="button button-primary" href="./locator-lens.zip" download><svg class="icon"><use href="#icon-download"/></svg>Download Locator Lens</a><span class="download-note">v1.0.0 · Chrome &amp; Edge · MIT license</span><a class="underlined-link install-source" data-repository href="https://github.com/JawwadUmar/playright-extension">Prefer the source? It’s on GitHub.</a></div>
+      <ol class="install-steps"><li><h3>Download &amp; unzip</h3><p>Download the ZIP and extract it somewhere you’d like to keep the extension.</p></li><li><h3>Make a little room</h3><p>Open <code>chrome://extensions</code> or <code>edge://extensions</code> and turn on <strong>Developer mode</strong>.</p></li><li><h3>Load it in</h3><p>Click <strong>Load unpacked</strong> and select the extracted <strong>locator-lens</strong> folder containing <code>manifest.json</code>. Pin Locator Lens to your toolbar.</p></li><li><h3>Find your first locator</h3><p>Open a regular webpage, click the extension, and enable <strong>Hover inspection</strong>. Hover an element. Copy its locator. Keep building.</p></li></ol>
+    </section>
+
+    <div class="shortcut-strip"><span>A little shortcut goes a long way.</span><div><span>Toggle inspection</span><kbd>Alt</kbd><span>+</span><kbd>Shift</kbd><span>+</span><kbd>L</kbd></div><div><span>Copy locator</span><kbd>Alt</kbd><span>+</span><kbd>Shift</kbd><span>+</span><kbd>C</kbd></div></div>
+
+    <section class="faq-section section-space" aria-labelledby="faq-title"><div><div class="section-label">GOOD TO KNOW</div><h2 class="display-title" id="faq-title">The small print.<br><em>Without the squint.</em></h2></div><div class="faq-list"><details><summary>Does it work on every page?<span class="details-icon" aria-hidden="true"></span></summary><p>It works on regular webpages where the extension has site access, including supported frames and open Shadow DOM. Browser settings pages, the Chrome Web Store, closed shadow trees, and inaccessible frames have restrictions. Local files need “Allow access to file URLs” enabled.</p></details><details><summary>What does “verified” actually mean?<span class="details-icon" aria-hidden="true"></span></summary><p>The locator resolves to exactly one element, and that element is the intended target in the current page state. The extension rechecks before copying. A page change can still affect the locator later, and a unique match doesn’t guarantee an element is ready to click.</p></details><details><summary>Do I need Playwright installed?<span class="details-icon" aria-hidden="true"></span></summary><p>You don’t need Node.js or Playwright to use the extension. To run the copied code, you’ll need your own Playwright project. Frame locators use APIs introduced in Playwright 1.43; the extension is validated against Playwright 1.65.1.</p></details><details><summary>Can I contribute or report a bug?<span class="details-icon" aria-hidden="true"></span></summary><p>Absolutely. Read the source and development instructions on <a data-repository href="https://github.com/JawwadUmar/playright-extension">GitHub</a>, or <a data-issues href="https://github.com/JawwadUmar/playright-extension/issues">open an issue</a>. Clear examples of tricky elements are especially welcome.</p></details></div></section>
+
+    <section class="closing"><div class="closing-mark" aria-hidden="true"><svg><use href="#icon-lens"/></svg></div><h2>One less thing to figure out.<br><em>One more thing you can build.</em></h2><a class="button button-primary" href="#get-started">Find your next locator</a></section>
+  </main>
+
+  <footer class="footer"><div class="container"><div class="footer-top"><div><span class="section-label">A SMALL CONTRIBUTION TO BETTER BUILDING.</span><p class="creator">Created by <a data-social="github" href="https://github.com/JawwadUmar" data-creator-name>Jawwad Umar</a><span class="brand-period">.</span></p></div><div class="social-links" aria-label="Creator social profiles"><a href="https://github.com/JawwadUmar" data-social="github">GitHub</a><span data-social="linkedin" class="social-placeholder" title="Profile link not added yet">LinkedIn <span aria-hidden="true">—</span></span><span data-social="x" class="social-placeholder" title="Profile link not added yet">X / Twitter <span aria-hidden="true">—</span></span><span data-social="website" class="social-placeholder" title="Profile link not added yet">Website <span aria-hidden="true">—</span></span></div></div><div class="footer-bottom"><a class="footer-brand" href="#">Locator Lens</a><span>Made to be useful. Free to be yours.</span><a href="https://github.com/JawwadUmar/playright-extension/blob/main/LICENSE" data-license>MIT License</a></div></div></footer>
+  <div id="status-message" class="status-message" role="status" aria-live="polite"></div>
+</body>
+</html>

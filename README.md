@@ -4,6 +4,21 @@ A complete Manifest V3 Chrome extension for finding **verified, unique Playwrigh
 
 The ready-to-load extension is in [`extension/`](extension/). **Node.js, a build step, an account, and an API key are not needed to use it.**
 
+## Project website
+
+The landing page is published at **[jawwadumar.github.io/playright-extension](https://jawwadumar.github.io/playright-extension/)**. It includes an interactive workflow preview, a ready-to-load extension download, installation instructions, and project information.
+
+Website source lives in [`site/`](site/). Update the creator name and social URLs in [`site/config.js`](site/config.js); empty social URLs remain unlinked placeholders. Fonts are self-hosted, and the page has no analytics or external runtime dependencies.
+
+```sh
+npm run site:build
+npm run site:serve
+```
+
+Preview at `http://127.0.0.1:4174/playright-extension/`. The build creates `.cache/site/` and a downloadable `locator-lens.zip` from the checked-in `extension/` directory, including its licenses. After changing extension source, run `npm run build` first to refresh that directory. Run `npm run site:test` for the website's desktop and mobile browser checks.
+
+The [Pages workflow](.github/workflows/pages.yml) publishes changes to the website or packaged extension on `main`. For first-time setup, enable **Settings → Pages → Source → GitHub Actions**. Subsequent matching pushes deploy automatically. Publishing requires repository access with permission to configure Pages and push workflows.
+
 ## Load in Chrome or Edge
 
 1. Open `chrome://extensions` (Edge: `edge://extensions`).
